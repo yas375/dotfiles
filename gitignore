@@ -8,3 +8,7 @@ xcuserdata
 
 # Reality Composer Pro
 *.rcuserdata
+
+# Claude
+.claude/settings.local.json
+CLAUDE.local.md
