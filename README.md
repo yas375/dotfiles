@@ -2,7 +2,6 @@
 
 - Install Xcode
 - Install homebrew
-- Install https://github.com/carlhuda/janus
 - Install VS Code
 
 ```sh
