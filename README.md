@@ -28,18 +28,19 @@ git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ${ZSH_CUSTOM:-$
 
 ### Rectangle
 
-* Use legacy key mappings.
+* Any mapping.
 * Conflict with mac’s "drag to corners"? Keep mac’s.
+* Remove all shortcuts
 * Settings -> Keys
-  * Top left: cmd + option + shift + arrow left
-  * Top right:  cmd + option + shift + arrow right
+  * Next Display: option + control + fn + arrow right
+  * Previous Display:  option + control + fn + arrow left
 
 ### Xcode
 
-* Setting > Text Editing > Editing > Include whitespace-only lines
-* Setting > Text Editing > Editing > Reformat code at column 120
-* Setting > Text Editing > Editing > Show reformatting guide
-* Setting > Text Editing > Indentation > Re-Indent on paste
+* Setting > Editing > Trim whitespace-only lines
+* Setting > Editing > Display > Reformat code at column 120
+* Setting > Editing > Editing > Show reformatting guide
+* Setting > Editing > Indentation > Re-Indent on paste
 
 #### Add "focus" behavior
 
