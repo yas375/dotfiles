@@ -19,6 +19,16 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:
 git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k
 ```
 
+### macOS
+
+* Settings > Menu Bar > Menu Bar Options > Sound > Always Show
+* Settings > Menu Bar > Menu Bar Options > Bluetooth > Show
+* Settings > Keyboard > Key repeat rate > Fast (max)
+* Settings > Keyboard > Delay until repeat > Short (max)
+* Settings > Keyboard > Text Input > Input Sources > Edit > Add > Russian – PC
+* Settings > Keyboard > Text Input > Input Sources > Edit > Use the Cast Lock key to switch to and from U.S.
+* Settings > Mouse > Tracking Speed > 8/10
+
 ### iTerm
 
 * Settings > Profiles > General > Working Directory > Reuse Previous session's directory
