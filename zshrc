@@ -84,6 +84,8 @@ plugins=(
   zsh-syntax-highlighting
 )
 
+# Must be set before oh-my-zsh runs compinit, so that _c gets registered
+fpath=(~/.zsh/functions $fpath)
 source $ZSH/oh-my-zsh.sh
 
 # User configuration
@@ -113,7 +115,6 @@ source $ZSH/oh-my-zsh.sh
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
 # Functions and their autocompletion
-fpath=(~/.zsh/functions $fpath)
 autoload -U ~/.zsh/functions/*(:t)
 
 # use .localrc for settings specific to one system
