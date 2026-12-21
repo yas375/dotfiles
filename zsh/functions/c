@@ -1,6 +1,7 @@
-# With no argument, pick a project with fzf (most recently modified first)
+# With no argument, pick a project with fzf (most recently modified first).
+# The last entry, ".", goes to ~/code itself.
 local dir=$1
 if [[ -z $dir ]]; then
-  dir=$(print -rl -- ~/code/*(N-/om:t) | fzf) || return
+  dir=$(print -rl -- ~/code/*(N-/om:t) . | fzf) || return
 fi
 cd ~/code/$dir
